@@ -1,0 +1,30 @@
+# ===== Java / Maven / Spring Boot (backend/) =====
+backend/target/
+backend/HELP.md
+*.class
+
+# ===== Node / React / Vite (frontend/) =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# ===== IDE =====
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment / secrets =====
+.env
+.env.local
+*.properties.local
+
+# ===== Logs (learned from last time — broad pattern to catch anything) =====
+*.log
+*log*.txt
